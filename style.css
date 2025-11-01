@@ -1,0 +1,98 @@
+  body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0d1117;
+      color: #e6edf3;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #161b22;
+      text-align: center;
+      padding: 30px 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    }
+
+    header h1 {
+      margin: 0;
+      color: #58a6ff;
+      font-size: 2.4rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #8b949e;
+      margin-top: 8px;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      background-color: #161b22;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(88, 166, 255, 0.1);
+    }
+
+    h2 {
+      color: #79c0ff;
+      border-bottom: 2px solid #58a6ff;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .tip-card {
+      background-color: #0d1117;
+      border: 1px solid rgba(88, 166, 255, 0.2);
+      border-radius: 12px;
+      padding: 20px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .tip-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px rgba(88, 166, 255, 0.3);
+    }
+
+    .tip-card i {
+      color: #58a6ff;
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+      transition: color 0.3s;
+    }
+
+    .tip-card:hover i {
+      color: #00ffb7;
+    }
+
+    .tip-card strong {
+      display: block;
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      color: #e6edf3;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #161b22;
+      color: #8b949e;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
