@@ -96,3 +96,10 @@
     footer a:hover {
       text-decoration: underline;
     }
+#blue{
+    color: rgb(49, 176, 219);
+    
+}
+#wh{
+    color: white;
+}
