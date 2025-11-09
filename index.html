@@ -3,101 +3,375 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cybersecurity Tips</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Cyber Security Awareness</title>
 
   <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #1e293b;
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #38bdf8;
+      border-bottom: 3px solid #38bdf8;
+    }
+
+    header h1 {
+      font-size: 2.6rem;
+      margin-bottom: 0.3rem;
+    }
+
+    header p {
+      color: #cbd5e1;
+      font-size: 1.1rem;
+    }
+
+    /* NAVIGATION */
+    nav {
+      background-color: #111827;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+    }
+
+    nav a:hover {
+      background-color: #1e293b;
+      border-radius: 5px;
+      color: #38bdf8;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: linear-gradient(rgba(15,23,42,0.8), rgba(15,23,42,0.8)), url('https://cdn.pixabay.com/photo/2016/11/29/04/17/hacker-1862303_960_720.jpg');
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      padding: 5rem 2rem;
+    }
+
+    .hero h2 {
+      color: #38bdf8;
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+      color: #cbd5e1;
+    }
+
+    /* GRID SECTION */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      padding: 3rem 2rem;
+    }
+
+    .card {
+      background-color: #1e293b;
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card h2 {
+      color: #38bdf8;
+      margin-bottom: 0.8rem;
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+
+    /* LIST SECTION */
+    .list-section {
+      background-color: #0f172a;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .list-section h2 {
+      color: #38bdf8;
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      list-style-type: square;
+      max-width: 800px;
+      margin: auto;
+      text-align: left;
+      color: #cbd5e1;
+    }
+
+    ul li {
+      margin-bottom: 0.6rem;
+    }
+
+    /* TABLE SECTION */
+    .table-section {
+      background-color: #1e293b;
+      padding: 2rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border-spacing: 0;
+      margin-top: 1rem;
+    }
+
+    th, td {
+      border: 1px solid #475569;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #0f172a;
+      color: #38bdf8;
+    }
+
+    caption {
+      caption-side: top;
+      margin-bottom: 10px;
+      font-weight: bold;
+      font-size: 1.2rem;
+      color: #38bdf8;
+    }
+
+    /* FORM */
+    form {
+      background-color: #1e293b;
+      max-width: 550px;
+      margin: 3rem auto;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    }
+
+    form h3 {
+      text-align: center;
+      margin-bottom: 1rem;
+      color: #38bdf8;
+    }
+
+    label {
+      display: block;
+      margin: 0.5rem 0 0.2rem;
+      font-weight: 500;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 0.6rem;
+      border: 1px solid #475569;
+      border-radius: 5px;
+      background-color: #0f172a;
+      color: #e2e8f0;
+      font-size: 0.95rem;
+    }
+
+    input[type="submit"] {
+      background-color: #38bdf8;
+      color: #0f172a;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      margin-top: 1rem;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0ea5e9;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #111827;
+      text-align: center;
+      padding: 1.2rem;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
+    /* PSEUDO SELECTORS */
+    a:visited {
+      color: #93c5fd;
+    }
+
+    a:focus {
+      outline: 2px solid #38bdf8;
+    }
+
+    tr:nth-child(even) {
+      background-color: #0f172a;
+    }
+
+    tr:hover {
+      background-color: #334155;
+    }
 
   </style>
 </head>
+
 <body>
+
+  <!-- HEADER -->
   <header>
-    <h1  id="wh">SecureSphere</h1>
-    <p  id="blue">Stay safe online and protect your digital footprint</p>
+    <h1>Cyber Security Awareness</h1>
+    <p>Defend Yourself Against Digital Threats</p>
   </header>
 
-  <main>
-    <h2  id="wh">Top Tips for Cyber Safety</h2>
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#tips">Tips</a>
+    <a href="#threats">Threats</a>
+    <a href="#quiz">Awareness Quiz</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-    <div class="tips-grid">
-      <div class="tip-card">
-        <i class="fa-solid fa-key"></i>
-        <strong  id="blue">Use Strong Passwords</strong>
-       <p id="wh">Create complex passwords with upper/lowercase letters, numbers, and symbols. Never reuse the same password across sites.</p>
-      </div>
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Protect Your Online Identity</h2>
+    <p>Cybercrime is rising globally. Learn how to recognize risks, secure your devices, and protect your data from hackers and scams.</p>
+  </section>
 
-      <div class="tip-card">
-        <i class="fa-solid fa-user-shield"></i>
-        <strong  id="blue">Enable Two-Factor Authentication</strong>
-        <p id="wh">Add an extra layer of protection with 2FA — even if your password is leaked, attackers can’t access your account.</p>
-      </div>
-
-      <div class="tip-card">
-        <i class="fa-solid fa-wifi"></i>
-        <strong  id="blue">Use Secure Wi-Fi</strong>
-        <p id="wh">Avoid using public Wi-Fi for banking or sensitive activities. Use a VPN for secure connections.</p>
-      </div>
-
-      <div class="tip-card">
-        <i class="fa-solid fa-bug"></i>
-        <strong  id="blue">Keep Software Updated</strong>
-        <p id="wh">Regularly update your OS, apps, browsers, and antivirus software to patch known vulnerabilities.</p>
-      </div>
-
-      <div class="tip-card">
-        <i class="fa-solid fa-envelope-open-text"></i>
-        <strong id="blue">Beware of Phishing Emails</strong>
-        Don’t click on suspicious links or open attachments from unknown senders — always verify before acting.
-      </div>
-
-      <div class="tip-card">
-        <i class="fa-solid fa-database"></i>
-        <strong  id="blue">Backup Your Data</strong>
-        Regularly back up important files to a secure cloud or external drive to avoid ransomware losses.
-      </div>
-
-      <div class="tip-card">
-        <i class="fa-solid fa-lock"></i>
-        <strong  id="blue">Use Encryption</strong>
-        Encrypt your data and devices to keep sensitive information safe even if your device is stolen.
-      </div>
-
-      <div class="tip-card">
-        <i class="fa-solid fa-user-secret"></i>
-        <strong  id="blue">Beware of Social Engineering</strong>
-        Attackers often trick you emotionally — always question unexpected requests for personal or financial info.
-      </div>
-
-      <div class="tip-card">
-        <i class="fa-solid fa-mobile-screen"></i>
-        <strong  id="blue">Secure Your Mobile Devices</strong>
-        Set screen locks, disable auto-connect for Wi-Fi, and use only trusted app stores.
-      </div>
-
-      <div class="tip-card">
-        <i class="fa-solid fa-globe"></i>
-        <strong  id="blue">Limit Online Sharing</strong>
-        Be careful with what you share on social media — attackers can gather info for identity theft or scams.
-      </div>
-
-      <div class="tip-card">
-        <i class="fa-solid fa-camera"></i>
-        <strong  id="blue">Cover Your Webcam</strong>
-        Prevent unauthorized camera access by covering or disabling your webcam when not in use.
-      </div>
-
-      <div class="tip-card">
-        <i class="fa-solid fa-file-shield"></i>
-        <strong  id="blue">Use Trusted Security Tools</strong>
-        Always use reliable antivirus, firewall, and password manager tools to secure your system.
-      </div>
+  <!-- GRID SECTION -->
+  <section id="tips" class="container">
+    <div class="card">
+      <h2>1. Use Strong Passwords</h2>
+      <p>Always include uppercase, lowercase, numbers, and symbols. Avoid reusing passwords across multiple sites.</p>
     </div>
-  </main>
 
+    <div class="card">
+      <h2>2. Enable Two-Factor Authentication</h2>
+      <p>Even if your password is stolen, 2FA provides an extra security barrier through your phone or email verification.</p>
+    </div>
+
+    <div class="card">
+      <h2>3. Avoid Phishing Links</h2>
+      <p>Hover over links before clicking. Check the sender’s email carefully and never share OTPs or personal details.</p>
+    </div>
+
+    <div class="card">
+      <h2>4. Update Regularly</h2>
+      <p>System updates patch security holes. Enable automatic updates on all your apps, browsers, and operating systems.</p>
+    </div>
+
+    <div class="card">
+      <h2>5. Backup Data</h2>
+      <p>Keep copies of your important data on cloud or offline drives to recover in case of ransomware or system crash.</p>
+    </div>
+  </section>
+
+  <!-- TABLE SECTION -->
+  <section id="threats" class="table-section">
+    <table>
+      <caption>Common Cyber Threats</caption>
+      <thead>
+        <tr>
+          <th>Threat</th>
+          <th>Description</th>
+          <th>Prevention</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Phishing</td>
+          <td>Tricking users into revealing personal information through fake websites or emails.</td>
+          <td>Don’t click on unknown links; verify sender identity.</td>
+        </tr>
+        <tr>
+          <td>Malware</td>
+          <td>Malicious software designed to damage or steal information.</td>
+          <td>Install antivirus, scan regularly, avoid illegal downloads.</td>
+        </tr>
+        <tr>
+          <td>Ransomware</td>
+          <td>Locks your files until ransom is paid.</td>
+          <td>Backup files, avoid suspicious attachments.</td>
+        </tr>
+        <tr>
+          <td>Keylogger</td>
+          <td>Records keystrokes to steal passwords.</td>
+          <td>Use updated OS and strong antivirus protection.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- LIST SECTION -->
+  <section class="list-section">
+    <h2>Top 7 Safety Practices</h2>
+    <ul>
+      <li>Think before clicking — verify links and attachments.</li>
+      <li>Use secure Wi-Fi and avoid public networks.</li>
+      <li>Always log out from shared computers.</li>
+      <li>Encrypt sensitive files and data.</li>
+      <li>Don’t overshare on social media.</li>
+      <li>Lock your phone and computer when not in use.</li>
+      <li>Learn to identify fake websites and messages.</li>
+    </ul>
+  </section>
+
+  <!-- FORM SECTION -->
+  <form id="contact">
+    <h3>Share Your Cyber Safety Tip</h3>
+
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" placeholder="Enter your email" required>
+
+    <label for="tip">Your Cyber Tip:</label>
+    <textarea id="tip" rows="3" placeholder="Write your best cyber safety advice..." required></textarea>
+
+    <label for="level">Your Awareness Level:</label>
+    <select id="level">
+      <option>Beginner</option>
+      <option>Intermediate</option>
+      <option>Advanced</option>
+    </select>
+
+    <input type="submit" value="Submit Tip">
+  </form>
+
+  <!-- FOOTER -->
   <footer>
-    <p>© 2025 CyberSecure | Learn more at 
-      <a href="https://www.cybersecurity.gov.in" target="_blank">cybersecurity.gov.in</a>
-    </p>
+    <p>© 2025 CyberSecure Project | Designed by [Your Name] | HTML & CSS Only</p>
   </footer>
+
 </body>
 </html>
